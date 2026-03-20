@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loco Lane</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at top, #111, #000);
+  color:white;
+  scroll-behavior:smooth;
+}
+
+section{padding:80px 10%;}
+
+h1,h2,h3{
+  font-family:'Playfair Display',serif;
+  color:#FFD700;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1519671482749-fd09be7ccebf');
+  background-size:cover;
+  background-position:center;
+}
+
+.hero h1{font-size:3.5rem;max-width:700px;}
+.hero p{margin:20px 0;max-width:600px;color:#ccc;}
+
+/* BUTTON */
+.btn{
+  background:linear-gradient(45deg,#FFD700,#C9A000);
+  color:black;
+  padding:14px 30px;
+  border:none;
+  font-weight:bold;
+  border-radius:30px;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow:0 0 20px rgba(255,215,0,0.5);
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 40px gold;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:25px;
+  border-radius:15px;
+  backdrop-filter:blur(15px);
+  transition:0.4s;
+  border:1px solid rgba(255,215,0,0.2);
+}
+
+.card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 0 30px rgba(255,215,0,0.6);
+}
+
+ul li{margin:10px 0;color:#ddd;}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  border-top:1px solid #222;
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Experience Luxury, Entertainment & Nightlife Like Never Before</h1>
+  <p>Welcome to Loco Lane — where premium dining meets immersive entertainment and unforgettable nightlife.</p>
+  <a href="#contact"><button class="btn">Reserve Your Experience</button></a>
+</section>
+
+<!-- INTRO -->
+<section>
+  <h2>✨ Introduction</h2>
+  <p>Step into a world where every moment is designed to impress. At Loco Lane, we redefine nightlife by blending fine dining, cocktails, and entertainment under one roof.</p>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2>🎯 Our Experience</h2>
+  <div class="cards">
+    <div class="card"><h3>🎳 Luxury Bowling</h3><p>Premium bowling experience in a vibrant setting.</p></div>
+    <div class="card"><h3>🪓 Axe Throwing</h3><p>Thrilling and safe axe throwing arena.</p></div>
+    <div class="card"><h3>🍸 Cocktail Bar</h3><p>Signature drinks crafted by experts.</p></div>
+  </div>
+</section>
+
+<!-- DINING -->
+<section>
+  <h2>🍽️ Dining Experience</h2>
+  <p>Enjoy world-class dishes crafted with passion, paired with exclusive beverages.</p>
+</section>
+
+<!-- EVENTS -->
+<section>
+  <h2>🎉 Events & Celebrations</h2>
+  <div class="cards">
+    <div class="card">🎂 Birthday Parties</div>
+    <div class="card">💼 Corporate Events</div>
+    <div class="card">🎉 Private Gatherings</div>
+    <div class="card">✨ Special Celebrations</div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <h2>🌟 Why Choose Loco Lane</h2>
+  <ul>
+    <li>✔ Premium Ambience</li>
+    <li>✔ Unique Entertainment</li>
+    <li>✔ High Quality Food</li>
+    <li>✔ Perfect for Groups</li>
+    <li>✔ Exceptional Experience</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>📍 Contact & Reservation</h2>
+  <p>📞 Call: 9036053321</p>
+  <p>💬 WhatsApp: <a href="https://wa.me/9036053321" style="color:gold;">Chat Now</a></p>
+  <p>📍 Location: Bangalore</p>
+  <br>
+  <a href="https://wa.me/9036053321"><button class="btn">Book Your Table Now</button></a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Loco Lane — Where Every Night Becomes a Story</p>
+  <p>© 2026 Loco Lane. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
